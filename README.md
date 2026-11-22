@@ -4,7 +4,7 @@
 
 ## English
 
-Custom frames and a propeller guard for RoBeeX drones. Download the SolidWorks files to adapt the designs to your needs, or use the STEP files to prepare your parts for 3D printing.
+Custom frames, a propeller guard, and camera stands for RoBeeX drones. Download the SolidWorks files to adapt the designs to your needs, or use the STEP files to prepare your parts for 3D printing.
 
 ### Available designs
 
@@ -14,12 +14,16 @@ Custom frames and a propeller guard for RoBeeX drones. Download the SolidWorks f
 | [Circular frame](frames/frame-02-circular/) | [Parts and assembly](frames/frame-02-circular/cad/) | [Top and bottom](frames/frame-02-circular/step/) | [Gallery](frames/frame-02-circular/images/) |
 | [Square frame, V2](frames/frame-03-square-v2/) | [Source files](frames/frame-03-square-v2/cad/) | [Top and bottom](frames/frame-03-square-v2/step/) | [Gallery](frames/frame-03-square-v2/images/) |
 | [Propeller guard](propeller-guard/) | [Source file](propeller-guard/cad/) | [STEP](propeller-guard/step/) | [Gallery](propeller-guard/images/) |
+| [Fixed 45-degree camera stand](camera-stands/fixed-45-degree/) | [Parts and assembly](camera-stands/fixed-45-degree/cad/) | [Both parts](camera-stands/fixed-45-degree/step/) | [Gallery](camera-stands/fixed-45-degree/images/) |
+| [Fixed 90-degree camera stand (ground view)](camera-stands/fixed-90-degree/) | [Parts and assembly](camera-stands/fixed-90-degree/cad/) | [Both parts](camera-stands/fixed-90-degree/step/) | [Gallery](camera-stands/fixed-90-degree/images/) |
 
 | Open frame | Circular frame |
 | :---: | :---: |
 | ![Open frame](frames/frame-01-open/images/view-01.png) | ![Circular frame](frames/frame-02-circular/images/view-01.png) |
 | Square frame V2 | Propeller guard |
 | ![Square frame V2](frames/frame-03-square-v2/images/view-01.png) | ![Propeller guard](propeller-guard/images/view-05.png) |
+| Fixed 45-degree camera stand | Fixed 90-degree camera stand |
+| ![Fixed 45-degree camera stand](camera-stands/fixed-45-degree/images/view-01.png) | ![Fixed 90-degree camera stand](camera-stands/fixed-90-degree/images/view-01.png) |
 
 ### Working with the files
 
@@ -47,7 +51,7 @@ These designs are intended primarily for **education and research**. Printed par
 
 <div dir="rtl" lang="fa">
 
-فریم‌ها و محافظ ملخ سفارشی برای پهپادهای RoBeeX. با فایل‌های سالیدورکس می‌توانید طرح‌ها را متناسب با نیاز خود تغییر دهید و با فایل‌های STEP قطعات را برای چاپ سه‌بعدی آماده کنید.
+فریم‌ها، محافظ ملخ و پایه‌های دوربین سفارشی برای پهپادهای RoBeeX. با فایل‌های سالیدورکس می‌توانید طرح‌ها را متناسب با نیاز خود تغییر دهید و با فایل‌های STEP قطعات را برای چاپ سه‌بعدی آماده کنید.
 
 ### طرح‌های موجود
 
@@ -55,6 +59,8 @@ These designs are intended primarily for **education and research**. Printed par
 - [فریم دایره‌ای](frames/frame-02-circular/)
 - [فریم مربعی، نسخهٔ ۲](frames/frame-03-square-v2/)
 - [محافظ ملخ](propeller-guard/)
+- [پایهٔ دوربین ثابت ۴۵ درجه](camera-stands/fixed-45-degree/)
+- [پایهٔ دوربین ثابت ۹۰ درجه (نمای زمین)](camera-stands/fixed-90-degree/)
 
 ### استفاده از فایل‌ها
 
@@ -84,7 +90,7 @@ These designs are intended primarily for **education and research**. Printed par
 
 <div dir="rtl" lang="ar">
 
-هياكل وواقٍ للمراوح بتصاميم مخصصة لطائرات RoBeeX دون طيار. يمكنك استخدام ملفات SolidWorks لتعديل التصاميم بما يناسب احتياجاتك، أو ملفات STEP لتحضير القطع للطباعة ثلاثية الأبعاد.
+هياكل وواقٍ للمراوح وحوامل كاميرا بتصاميم مخصصة لطائرات RoBeeX دون طيار. يمكنك استخدام ملفات SolidWorks لتعديل التصاميم بما يناسب احتياجاتك، أو ملفات STEP لتحضير القطع للطباعة ثلاثية الأبعاد.
 
 ### التصاميم المتاحة
 
@@ -92,6 +98,8 @@ These designs are intended primarily for **education and research**. Printed par
 - [الهيكل الدائري](frames/frame-02-circular/)
 - [الهيكل المربع، الإصدار الثاني](frames/frame-03-square-v2/)
 - [واقي المراوح](propeller-guard/)
+- [حامل كاميرا ثابت بزاوية ٤٥ درجة](camera-stands/fixed-45-degree/)
+- [حامل كاميرا ثابت بزاوية ٩٠ درجة (رؤية الأرض)](camera-stands/fixed-90-degree/)
 
 ### استخدام الملفات
 
